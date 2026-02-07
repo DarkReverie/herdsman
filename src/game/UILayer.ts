@@ -4,9 +4,11 @@ import { signal } from "../core/services/SignalService";
 import { EVENTS } from "../../assets/configs/signals";
 import { BaseScene } from "../core/base/BaseScene";
 import { TextStyles } from "../../assets/configs/styles";
+import { AnimalCounter } from "./AnimalCounter";
 
 export class UILayer extends BaseScene {
   private buttonContainer = new Container();
+  private animalCounter!: AnimalCounter;
 
   private soundBtn!: Container;
   private backBtn!: Container;
@@ -30,13 +32,10 @@ export class UILayer extends BaseScene {
       signalType: EVENTS.SOUND_TOGGLE,
     });
 
-    this.backBtn = this.createButton({
-      text: "MENU",
-      signalType: EVENTS.LOAD_SCENE,
-      signalPayload: { type: "MENU", payload: 0 },
-    });
+      this.animalCounter = new AnimalCounter(); // total = скільки треба здати для перемоги
+      this.addChild(this.animalCounter);
 
-    this.buttonContainer.addChild(this.soundBtn, this.backBtn);
+    this.buttonContainer.addChild(this.soundBtn, this.animalCounter);
   }
 
   private createButton(options: {

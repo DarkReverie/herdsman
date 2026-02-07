@@ -1,0 +1,96 @@
+{"frames": {
+
+"idle_0.png":
+{
+	"frame": {"x":143,"y":1,"w":31,"h":26},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":22,"w":31,"h":26},
+	"sourceSize": {"w":48,"h":48}
+},
+"idle_1.png":
+{
+	"frame": {"x":109,"y":1,"w":32,"h":26},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":22,"w":32,"h":26},
+	"sourceSize": {"w":48,"h":48}
+},
+"idle_2.png":
+{
+	"frame": {"x":1,"y":1,"w":35,"h":26},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":22,"w":35,"h":26},
+	"sourceSize": {"w":48,"h":48}
+},
+"idle_3.png":
+{
+	"frame": {"x":74,"y":1,"w":33,"h":26},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":22,"w":33,"h":26},
+	"sourceSize": {"w":48,"h":48}
+},
+"walk_0.png":
+{
+	"frame": {"x":333,"y":1,"w":38,"h":24},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":24,"w":38,"h":24},
+	"sourceSize": {"w":48,"h":48}
+},
+"walk_1.png":
+{
+	"frame": {"x":176,"y":1,"w":35,"h":25},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":5,"y":23,"w":35,"h":25},
+	"sourceSize": {"w":48,"h":48}
+},
+"walk_2.png":
+{
+	"frame": {"x":38,"y":1,"w":34,"h":26},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":22,"w":34,"h":26},
+	"sourceSize": {"w":48,"h":48}
+},
+"walk_3.png":
+{
+	"frame": {"x":213,"y":1,"w":34,"h":25},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":23,"w":34,"h":25},
+	"sourceSize": {"w":48,"h":48}
+},
+"walk_4.png":
+{
+	"frame": {"x":249,"y":1,"w":40,"h":24},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":24,"w":40,"h":24},
+	"sourceSize": {"w":48,"h":48}
+},
+"walk_5.png":
+{
+	"frame": {"x":291,"y":1,"w":40,"h":24},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":24,"w":40,"h":24},
+	"sourceSize": {"w":48,"h":48}
+}},
+"animations": {
+	"idle": ["idle_0.png","idle_1.png","idle_2.png","idle_3.png"],
+	"walk": ["walk_0.png","walk_1.png","walk_2.png","walk_3.png","walk_4.png","walk_5.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.1",
+	"image": "shiba_frames.png",
+	"format": "RGBA8888",
+	"size": {"w":372,"h":28},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:d758e8cb51151522736fd731ccc91129:8af14ffe23d358f2fa5dde57ec8c9107:1189932c883992b5efdf84ad807adac7$"
+}
+}

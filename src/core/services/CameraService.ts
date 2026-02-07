@@ -121,7 +121,7 @@ export class CameraService {
     this.cameraContainer.pivot.y += (desiredPivotY - this.cameraContainer.pivot.y) * lerpFactor;
 
     const renderer = this.app.app.renderer;
-    const camX = renderer.width * 0.5 - 700;
+    const camX = renderer.width * 0.5 - 250;
     const camY = renderer.height * 0.5 + 500;
     this.cameraContainer.position.set(camX, camY);
   };

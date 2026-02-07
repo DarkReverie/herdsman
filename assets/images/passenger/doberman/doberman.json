@@ -1,0 +1,96 @@
+{"frames": {
+
+"idle_0.png":
+{
+	"frame": {"x":1,"y":32,"w":31,"h":32},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":16,"w":31,"h":32},
+	"sourceSize": {"w":48,"h":48}
+},
+"idle_1.png":
+{
+	"frame": {"x":35,"y":32,"w":31,"h":32},
+	"rotated": true,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":16,"w":31,"h":32},
+	"sourceSize": {"w":48,"h":48}
+},
+"idle_2.png":
+{
+	"frame": {"x":109,"y":31,"w":32,"h":32},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":16,"w":32,"h":32},
+	"sourceSize": {"w":48,"h":48}
+},
+"idle_3.png":
+{
+	"frame": {"x":143,"y":31,"w":32,"h":32},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":3,"y":16,"w":32,"h":32},
+	"sourceSize": {"w":48,"h":48}
+},
+"walk_0.png":
+{
+	"frame": {"x":135,"y":1,"w":42,"h":28},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":2,"y":20,"w":42,"h":28},
+	"sourceSize": {"w":48,"h":48}
+},
+"walk_1.png":
+{
+	"frame": {"x":47,"y":1,"w":40,"h":29},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":4,"y":19,"w":40,"h":29},
+	"sourceSize": {"w":48,"h":48}
+},
+"walk_2.png":
+{
+	"frame": {"x":69,"y":33,"w":38,"h":30},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":6,"y":18,"w":38,"h":30},
+	"sourceSize": {"w":48,"h":48}
+},
+"walk_3.png":
+{
+	"frame": {"x":179,"y":1,"w":37,"h":30},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":7,"y":18,"w":37,"h":30},
+	"sourceSize": {"w":48,"h":48}
+},
+"walk_4.png":
+{
+	"frame": {"x":1,"y":1,"w":44,"h":29},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":19,"w":44,"h":29},
+	"sourceSize": {"w":48,"h":48}
+},
+"walk_5.png":
+{
+	"frame": {"x":89,"y":1,"w":44,"h":28},
+	"rotated": false,
+	"trimmed": true,
+	"spriteSourceSize": {"x":0,"y":20,"w":44,"h":28},
+	"sourceSize": {"w":48,"h":48}
+}},
+"animations": {
+	"idle": ["idle_0.png","idle_1.png","idle_2.png","idle_3.png"],
+	"walk": ["walk_0.png","walk_1.png","walk_2.png","walk_3.png","walk_4.png","walk_5.png"]
+},
+"meta": {
+	"app": "https://www.codeandweb.com/texturepacker",
+	"version": "1.1",
+	"image": "doberman_frames.png",
+	"format": "RGBA8888",
+	"size": {"w":217,"h":64},
+	"scale": "1",
+	"smartupdate": "$TexturePacker:SmartUpdate:cf213d01a7d1e4a7095406932d5fd7c7:f1e12ae89186b7c71d42b16f629ce2d3:3680102ad9a011e9a9d7e0cef7844afe$"
+}
+}

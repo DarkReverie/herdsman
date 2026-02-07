@@ -1,19 +1,27 @@
 {
   "images": {
     "images/backgrounds/cloud_bg.png": "assets/images/backgrounds/cloud_bg.png",
+    "images/backgrounds/game_background.png": "assets/images/backgrounds/game_background.png",
     "images/backgrounds/level_0.png": "assets/images/backgrounds/level_0.png",
     "images/backgrounds/level_1.png": "assets/images/backgrounds/level_1.png",
     "images/backgrounds/level_2.png": "assets/images/backgrounds/level_2.png",
     "images/backgrounds/main_menu.png": "assets/images/backgrounds/main_menu.png",
-    "images/passenger/down/passenger_down.json": "assets/images/passenger/down/passenger_down.json",
-    "images/passenger/down/passenger_down_frames.png": "assets/images/passenger/down/passenger_down_frames.png",
-    "images/passenger/up/passenger_up.json": "assets/images/passenger/up/passenger_up.json",
-    "images/passenger/up/passenger_up_frames.png": "assets/images/passenger/up/passenger_up_frames.png"
+    "images/character/knight.json": "assets/images/character/knight.json",
+    "images/character/knight_frames.png": "assets/images/character/knight_frames.png",
+    "images/passenger/blackCat/black_cat.json": "assets/images/passenger/blackCat/black_cat.json",
+    "images/passenger/blackCat/black_cat_frames.png": "assets/images/passenger/blackCat/black_cat_frames.png",
+    "images/passenger/doberman/doberman.json": "assets/images/passenger/doberman/doberman.json",
+    "images/passenger/doberman/doberman_frames.png": "assets/images/passenger/doberman/doberman_frames.png",
+    "images/passenger/orangeCat/orange_cat.json": "assets/images/passenger/orangeCat/orange_cat.json",
+    "images/passenger/orangeCat/orange_cat_frames.png": "assets/images/passenger/orangeCat/orange_cat_frames.png",
+    "images/passenger/shiba/shiba.json": "assets/images/passenger/shiba/shiba.json",
+    "images/passenger/shiba/shiba_frames.png": "assets/images/passenger/shiba/shiba_frames.png"
   },
   "sounds": {
-    "sounds/enemy_kill.mp3": "assets/sounds/enemy_kill.mp3",
-    "sounds/game_lose.mp3": "assets/sounds/game_lose.mp3",
-    "sounds/game_win.mp3": "assets/sounds/game_win.mp3",
-    "sounds/main_music.mp3": "assets/sounds/main_music.mp3"
+    "sounds/bark.mp3": "assets/sounds/bark.mp3",
+    "sounds/deposit.mp3": "assets/sounds/deposit.mp3",
+    "sounds/main_music.mp3": "assets/sounds/main_music.mp3",
+    "sounds/meow.mp3": "assets/sounds/meow.mp3",
+    "sounds/walk.mp3": "assets/sounds/walk.mp3"
   }
 }

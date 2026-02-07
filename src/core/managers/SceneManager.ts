@@ -36,10 +36,10 @@ export class SceneManager {
     });
   }
 
-  private handleLoadScene = ({ type, payload }: SceneLoadPayload) => {
+  private handleLoadScene = ({ type }: SceneLoadPayload) => {
     this.resetCurrentScene();
 
-    const scene = SceneFactory.create(type, payload);
+    const scene = SceneFactory.create(type);
     scene.setRenderer(this.renderer);
     this.currentScene = scene;
     this.stage.addChild(scene);
