@@ -1,6 +1,6 @@
 import { Container, Graphics, Rectangle, Bounds } from "pixi.js";
-import { Character } from "./Character";
-import {signal} from "../core/services/SignalService";
+import { Character } from "./character/Character";
+import {signal} from "../../core/services/SignalService";
 
 type DeployZoneOpts = {
     alpha?: number;

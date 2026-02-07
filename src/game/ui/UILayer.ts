@@ -1,9 +1,9 @@
 import { Container, Graphics, Text } from "pixi.js";
 
-import { signal } from "../core/services/SignalService";
-import { EVENTS } from "../../assets/configs/signals";
-import { BaseScene } from "../core/base/BaseScene";
-import { TextStyles } from "../../assets/configs/styles";
+import { signal } from "../../core/services/SignalService";
+import { EVENTS } from "../../../assets/configs/signals";
+import { BaseScene } from "../../core/base/BaseScene";
+import { TextStyles } from "../../../assets/configs/styles";
 import { AnimalCounter } from "./AnimalCounter";
 
 export class UILayer extends BaseScene {

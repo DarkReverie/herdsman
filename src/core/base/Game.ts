@@ -7,7 +7,6 @@ import { SceneManager } from "../managers/SceneManager";
 import { SoundManager } from "../managers/SoundManager";
 import { signal } from "../services/SignalService";
 import { CameraService } from "../services/CameraService";
-import { tweenGroup } from "../utils/tweenGroupUtility";
 
 export class Game {
   private static instance: Game;
@@ -57,7 +56,6 @@ export class Game {
     signal.dispatch(EVENTS.LOAD_SCENE, { type: "MENU", payload: 0 });
 
     Ticker.shared.add((ticker) => {
-      tweenGroup.update(performance.now());
       this.cameraService.update(ticker.deltaMS);
       signal.dispatch(EVENTS.APP_UPDATE, ticker.deltaMS);
     });

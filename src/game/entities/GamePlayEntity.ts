@@ -1,20 +1,18 @@
 import { Container, AnimatedSprite, Texture } from "pixi.js";
-import { Tween, Easing } from "@tweenjs/tween.js";
-import { tweenGroup } from "../core/utils/tweenGroupUtility";
+import gsap from "gsap";
 
 export type MoveState = "idle" | "walk";
 
-export abstract class GameEntity extends Container {
+export abstract class GamePlayEntity extends Container {
     protected sprite?: AnimatedSprite;
     protected animations?: Record<MoveState, Texture[]>;
 
     protected state: MoveState = "idle";
-    protected moveTween: Tween<any> | null = null;
+    protected moveTween: gsap.core.Tween | null = null;
 
     protected abstract getTextures(state: MoveState): Texture[] | undefined;
 
     protected onStateChanged(prev: MoveState, next: MoveState) {
-        // hook for sounds etc.
     }
 
     protected setState(next: MoveState) {
@@ -35,7 +33,7 @@ export abstract class GameEntity extends Container {
 
     public stopMove() {
         if (this.moveTween) {
-            this.moveTween.stop();
+            this.moveTween.kill();
             this.moveTween = null;
         }
         this.setState("idle");
@@ -43,7 +41,7 @@ export abstract class GameEntity extends Container {
 
     public moveTo(targetX: number, targetY: number, speedPxPerSec = 500) {
         if (this.moveTween) {
-            this.moveTween.stop();
+            this.moveTween.kill();
             this.moveTween = null;
         }
 
@@ -56,19 +54,19 @@ export abstract class GameEntity extends Container {
             return;
         }
 
-        const durationMs = Math.max(60, (dist / speedPxPerSec) * 1000);
+        const durationSec = Math.max(0.06, dist / speedPxPerSec);
+
         this.setState("walk");
 
-        const state = { x: this.x, y: this.y };
-
-        this.moveTween = new Tween(state, tweenGroup)
-            .to({ x: targetX, y: targetY }, durationMs)
-            .easing(Easing.Linear.None)
-            .onUpdate(() => this.position.set(state.x, state.y))
-            .onComplete(() => {
+        this.moveTween = gsap.to(this, {
+            x: targetX,
+            y: targetY,
+            duration: durationSec,
+            ease: "none",
+            onComplete: () => {
                 this.moveTween = null;
                 this.setState("idle");
-            })
-            .start();
+            },
+        });
     }
 }

@@ -4,7 +4,7 @@ import { EVENTS } from "../../../assets/configs/signals";
 import { signal } from "../services/SignalService";
 import { SceneFactory } from "../factories/SceneFactory";
 import { ResizerService } from "../services/ResizerService";
-import { tweenGroup } from "../utils/tweenGroupUtility";
+import {BaseScene} from "../base/BaseScene";
 type SceneLoadPayload = {
   type: string;
   payload?: any;
@@ -12,7 +12,7 @@ type SceneLoadPayload = {
 export class SceneManager {
   private static instance: SceneManager;
 
-  private currentScene: Container | null = null;
+  private currentScene: BaseScene | null = null;
   private stage!: Container<any>;
   private renderer!: Renderer;
   private resizer!: ResizerService;
@@ -31,7 +31,7 @@ export class SceneManager {
     this.resizer = resizer;
     signal.on(EVENTS.LOAD_SCENE, this.handleLoadScene);
     signal.on(EVENTS.APP_UPDATE, (delta: number) => {
-      const scene = this.currentScene as any;
+      const scene = this.currentScene;
       scene?.update?.(delta);
     });
   }
@@ -48,8 +48,6 @@ export class SceneManager {
   };
 
   private resetCurrentScene() {
-    tweenGroup.removeAll();
-
     if (this.currentScene) {
       this.stage.removeChild(this.currentScene);
       this.currentScene.destroy({ children: true });

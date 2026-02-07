@@ -1,7 +1,7 @@
 import { Container, Text } from "pixi.js";
-import {signal} from "../core/services/SignalService";
-import { EVENTS } from "../../assets/configs/signals";
-import { TextStyles } from "../../assets/configs/styles";
+import {signal} from "../../core/services/SignalService";
+import { EVENTS } from "../../../assets/configs/signals";
+import { TextStyles } from "../../../assets/configs/styles";
 
 export class AnimalCounter extends Container {
     private deployed = 0;
